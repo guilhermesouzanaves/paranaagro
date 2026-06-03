@@ -1,0 +1,51 @@
+.patrocinio{
+height:450px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1600&q=80') center/cover;
+}
+
+.patrocinio-conteudo{
+max-width:800px;
+padding:20px;
+}
+
+.patrocinio h2{
+font-size:1.2rem;
+letter-spacing:3px;
+color:#4CAF50;
+margin-bottom:10px;
+}
+
+.patrocinio h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+.patrocinio p{
+font-size:1.2rem;
+}
+.tabela-agro{
+width:100%;
+background:rgb(113, 45, 223);
+border-collapse:collapse;
+border-radius:15px;
+overflow:hidden;
+}
+
+.tabela-agro th{
+background:#1B5E20;
+color:white;
+padding:15px;
+}
+
+.tabela-agro td{
+padding:12px;
+border-bottom:1px solid #ddd;
+text-align:center;
+}

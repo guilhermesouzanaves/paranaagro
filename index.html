@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guilherme & Calobresi</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+        body{background:#f5f5f5;color:#333}
+        
+        /* Menu de Navegação */
+        nav{position:fixed;top:0;width:100%;background:#111;padding:15px;z-index:1000}
+        nav ul{display:flex;justify-content:center;gap:20px;list-style:none;flex-wrap:wrap}
+        nav a{color:#fff;text-decoration:none;font-weight:bold}
+        
+        /* Banner Inicial */
+        header{height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80') center/cover}
+        .hero h1{font-size:3.5rem; margin-bottom: 10px;}
+        
+        /* Botões */
+        .btn{display:inline-block;margin-top:20px;padding:14px 30px;background:#4CAF50;color:#fff;text-decoration:none;border-radius:30px;font-weight:bold;transition: background 0.3s;}
+        .btn:hover{background:#388E3C;}
+        
+        /* Estrutura das Seções */
+        section{padding:80px 10%; scroll-margin-top: 60px;}
+        .titulo{text-align:center;color:#1B5E20;margin-bottom:30px}
+        
+        /* Sistema de Cards Geral */
+        .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+        .card{background:#fff;padding:25px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,.1);transition: transform 0.3s ease, box-shadow 0.3s ease;}
+        .card:hover{transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,.15);}
+        .card i{font-size:40px;color:#4CAF50;margin-bottom:10px}
+        
+        /* Customização para a área da Cadeia Produtiva */
+        #cadeia-produtiva .card { border-top: 5px solid #4CAF50; }
+        #cadeia-produtiva .card h3 { color: #1B5E20; margin-bottom: 10px; }
+        
+        /* Estilos do Calendário Agrícola */
+        #calendario { background-color: #e8f5e9; border-radius: 15px; }
+        .card-container { display: flex; gap: 20px; flex-wrap: wrap; }
+        .card-container .card { flex: 1; min-width: 250px; border-left: 5px solid #2E7D32; border-top: none; }
+        .card-container .card h3 { color: #1B5E20; margin-bottom: 10px; }
+        .card-container .card p { margin: 5px 0; }
+        
+        /* Vídeos Youtube */
+        .video-container { margin-bottom: 30px; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,.1); }
+        
+        /* Galeria */
+        .galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+        .galeria img{width:100%;height:250px;object-fit:cover;border-radius:15px}
+        
+        /* Contato e Rodapé */
+        .contato{text-align:center;background:#fff;padding:30px;border-radius:15px}
+        footer{background:#111;color:#fff;text-align:center;padding:20px}
+        .whatsapp{position:fixed;right:20px;bottom:20px;background:#25D366;color:#fff;width:65px;height:65px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:34px;text-decoration:none;z-index: 2000;}
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#maquinas">Compra de Máquinas</a></li>
+            <li><a href="#servicos">Produção</a></li>
+            <li><a href="#painel">Painel Agro</a></li>
+            <li><a href="#carnes">Carnes</a></li>
+            <li><a href="#onde-comprar">Onde Comprar</a></li>
+            <li><a href="#cadeia-produtiva">Cadeia e Exportações</a></li>
+            <li><a href="#calendario">Calendário</a></li>
+            <li><a href="#videos">Vídeos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio">
+        <div class="hero">
+            <h1>🌱 Panana de Destaque</h1>
+            <p>Cultivando o futuro com tecnologia, qualidade e sustentabilidade.</p>
+            <p style="margin-top: 15px; font-weight: bold; color: #ffeb3b;">Patrocínio: Cocamar Cooperativa Agroindustrial</p>
+            <a class="btn" href="#contato">Falar Conosco</a>
+            <a class="btn" href="https://www.cocamar.com.br" target="_blank" style="background:#0056b3; margin-left: 10px;">Conhecer a Cocamar</a>
+        </div>
+    </header>
+
+    <section id="maquinas">
+        <h2 class="titulo">🚜 Compra de Máquinas</h2>
+        <div class="cards">
+            <div class="card">
+                <i class="fa-solid fa-tractor"></i>
+                <h3>Tratores</h3>
+                <p>Encontre tratores novos e usados.</p>
+                <a class="btn" href="https://www.tratoresecolheitadeiras.com.br/" target="_blank">Ver Tratores</a>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-gears"></i>
+                <h3>Implementos</h3>
+                <p>Plantadeiras, pulverizadores e implementos agrícolas.</p>
+                <a class="btn" href="https://www.tratoresecolheitadeiras.com.br/" target="_blank">Ver Implementos</a>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-industry"></i>
+                <h3>Colheitadeiras</h3>
+                <p>Máquinas para colheita com diversas opções.</p>
+                <a class="btn" href="https://www.tratoresecolheitadeiras.com.br/" target="_blank">Ver Colheitadeiras</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos">
+        <h2 class="titulo">🚜 Nossas Produções</h2>
+        <div class="cards">
+            <div class="card"><i class="fa-solid fa-seedling"></i><h3>Soja</h3><p>Alta produtividade e sustentabilidade.</p></div>
+            <div class="card"><i class="fa-solid fa-wheat-awn"></i><h3>Milho</h3><p>Qualidade em todas as etapas do cultivo.</p></div>
+            <div class="card"><i class="fa-solid fa-tractor"></i><h3>Tecnologia</h3><p>Agricultura de precisão e máquinas modernas.</p></div>
+        </div>
+    </section>
+
+    <section id="painel">
+        <h2 class="titulo">📈 Painel Agro Educativo</h2>
+        <div class="cards">
+            <div class="card"><i class="fa-solid fa-building"></i><h3>Cooperativa</h3><p>União de produtores para comercialização, armazenagem e compra de insumos.</p></div>
+            <div class="card"><i class="fa-solid fa-users"></i><h3>Cooperado</h3><p>Produtor participante da cooperativa com acesso a benefícios e serviços.</p></div>
+            <div class="card"><i class="fa-solid fa-seedling"></i><h3>Sacas de Soja</h3><p>1 saca = 60 kg. Exemplo: 100 sacas = 6 toneladas.</p></div>
+            <div class="card"><i class="fa-solid fa-cow"></i><h3>Pecuária</h3><p>Criação de animais para produção de carne, leite e genética.</p></div>
+            <div class="card"><i class="fa-solid fa-weight-scale"></i><h3>Arroba (@)</h3><p>1 arroba equivale a 15 kg.</p></div>
+            <div class="card"><i class="fa-solid fa-chart-line"></i><h3>Exemplo</h3><p>20 arrobas correspondem a aproximadamente 300 kg.</p></div>
+        </div>
+    </section>
+
+    <section id="carnes">
+        <h2 class="titulo">🥩 Tipos de Carne</h2>
+        <div class="cards">
+            <div class="card"><h3>🐂 Carne Bovina</h3><p>Picanha, alcatra, contrafilé, maminha, fraldinha e filé mignon.</p></div>
+            <div class="card"><h3>🐔 Frango</h3><p>Peito, coxa, sobrecoxa, asa e filé de peito.</p></div>
+            <div class="card"><h3>🐖 Carne Suína</h3><p>Lombo, pernil, costela e filé suíno.</p></div>
+            <div class="card"><h3>🐟 Peixes</h3><p>Tilápia, tambaqui, pintado e outras espécies.</p></div>
+        </div>
+    </section>
+
+    <section id="onde-comprar">
+        <h2 class="titulo">📍 Onde Comprar - Unidades Cocamar</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Cocamar - Unidade Rolândia</h3>
+                <p style="margin-bottom: 15px;">Av. Iguaçu, 425 - Parque Industrial Bandeirantes</p>
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.261908611986!2d-51.391814924670876!3d-23.302600771343714!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94eb67c93c5bb9db%3A0xf5f9d4acd46da4b0!2sCocamar%20-%20Unidade%20Rol%C3%A2ndia!5e0!3m2!1spt-BR!2sbr!4v1710000000000!5m2!1spt-BR!2sbr" 
+                    width="100%" 
+                    height="300" 
+                    style="border:0; border-radius: 10px;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <div class="card">
+                <h3>Cocamar - Unidade Loja Cambé</h3>
+                <p style="margin-bottom: 15px;">Estr. da Prata, 141 - Jardim do Cafe</p>
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3659.130385208573!2d-51.29147832467184!3d-23.273716370163353!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94eb59deba80db7d%3A0x2d93e89ca092d681!2sCocamar%20-%20Unidade%20Loja%20Camb%C3%A9!5e0!3m2!1spt-BR!2sbr!4v1710000000000!5m2!1spt-BR!2sbr" 
+                    width="100%" 
+                    height="300" 
+                    style="border:0; border-radius: 10px;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="cadeia-produtiva">
+        <h2 class="titulo">🌾 Entenda a Cadeia Produtiva e as Exportações</h2>
+        <div class="cards">
+            <div class="card">
+                <i class="fa-solid fa-building-wheat"></i>
+                <h3>1. Cocamar Cooperativa Agroindustrial</h3>
+                <p><strong>O que faz:</strong> Apoia produtores rurais fornecendo insumos (sementes, fertilizantes), assistência técnica e estruturas de armazenamento. Destaca-se também no processamento industrial, fabricando óleos vegetais, fios têxteis, sucos e rações.</p>
+                <p style="margin-top: 10px;"><strong>Exportações:</strong> Exporta em larga escala commodities como soja, milho, café, algodão e derivados de laranja para grandes mercados internacionais na Europa, Ásia e Américas.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-gears"></i>
+                <h3>2. Compra de Máquinas e Implementos</h3>
+                <p><strong>O que faz:</strong> Focadas em tecnologia e infraestrutura de ponta, essas empresas vendem, alugam e realizam a manutenção de maquinários pesados essenciais, como tratores de alta potência, colheitadeiras e pulverizadores de precisão.</p>
+                <p style="margin-top: 10px;"><strong>Exportações:</strong> Embora operem no mercado interno, impulsionam as exportações indiretamente. A tecnologia de ponta reduz desperdícios na colheita e eleva a qualidade dos grãos brasileiros às exigências internacionais.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-tractor"></i>
+                <h3>3. Produtor Agropecuário (Rural)</h3>
+                <p><strong>O que faz:</strong> É a base operacional de toda a cadeia. Gerencia propriedades, cuida do manejo correto do solo, realiza o plantio e colheita de grãos (soja e milho) e administra a pecuária, investindo em agricultura de precisão para maximizar a produtividade por hectare.</p>
+                <p style="margin-top: 10px;"><strong>Exportações:</strong> É a origem física de tudo o que é enviado para o exterior. A produção entregue nos silos da cooperativa compõe os lotes que abastecem navios nos grandes portos. Sem a eficiência no campo, o país não teria volume comercializável.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-cow"></i>
+                <h3>4. Lar Cooperativa Agroindustrial</h3>
+                <p><strong>O que faz:</strong> Possui forte atuação na recepção de grãos e uma cadeia verticalizada de proteína animal. Atua intensamente na avicultura (desde a produção de ovos até o abate de frangos), suinocultura e laticínios, além de possuir fábricas de ração e sua própria divisão de máquinas.</p>
+                <p style="margin-top: 10px;"><strong>Exportações:</strong> É uma referência global na exportação de carne de frango e cortes suínos, atendendo rigorosos padrões sanitários mundiais. Envia toneladas de proteína animal e grãos processados para a Ásia, Europa, Oriente Médio e África.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="calendario">
+        <h2 class="titulo">📅 Calendário Agrícola</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Safra de Soja</h3>
+                <p><strong>Plantio:</strong> Setembro a Dezembro</p>
+                <p><strong>Colheita:</strong> Janeiro a Maio</p>
+            </div>
+            <div class="card">
+                <h3>Safra de Milho</h3>
+                <p><strong>Plantio:</strong> Setembro a Janeiro</p>
+                <p><strong>Colheita:</strong> Janeiro a Julho</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria">
+        <h2 class="titulo">🖼️ Galeria Agro</h2>
+        <div class="galeria">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1200&q=80" alt="Agro 1">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80" alt="Agro 2">
+            <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80" alt="Agro 3">
+        </div>
+    </section>
+
+    <section id="videos">
+        <h2 class="titulo">🎥 Vídeos Agro</h2>
+        <div class="video-container">
+            <iframe width="100%" height="500" src="https://www.youtube.com/embed/xUk6RPp9j4o" allowfullscreen style="border:none;"></iframe>
+        </div>
+        <div class="video-container">
+            <iframe width="100%" height="500" src="https://www.youtube.com/embed/Z41Ci7vDaw0" allowfullscreen style="border:none;"></iframe>
+        </div>
+        <div class="video-container">
+            <iframe width="100%" height="500" src="https://www.youtube.com/embed/ucWcno0vBiM" allowfullscreen style="border:none;"></iframe>
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2 class="titulo">📞 Contato</h2>
+        <div class="contato">
+            <h3>pananadestaque</h3>
+            <p>WhatsApp: +55 43 99973-0899</p>
+            <p>Instagram: @pananadestaque</p>
+            <br>
+            <a class="btn" href="https://wa.me/5543999730899" target="_blank">WhatsApp</a>
+        </div>
+    </section>
+
+    <footer>© 2026 PANANA DE DESTAQUE 2-A</footer>
+
+    <a class="whatsapp" href="https://wa.me/5543999730899" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+
+</body>
+</html>
+
+```
